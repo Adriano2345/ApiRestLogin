@@ -1,72 +1,65 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Login y Registro</title>
-  <!-- Enlazamos nuestro CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- FORMULARIO DE LOGIN -->
   <header class="registros-container">
-    <form class="form-login" action="http://localhost:8080/api/login" method="post" autocomplete="off">
+    <form class="form-login" autocomplete="off">
       
-      <!-- Grupo de usuario -->
       <div class="form-group">
         <label for="usuario" class="usuario">USUARIO:</label>
         <input id="usuario" name="usuario" class="input" type="text" placeholder="Ingresa tu usuario" required>
       </div>
 
-      <!-- Grupo de contraseña -->
       <div class="form-group">
         <label for="contrasena" class="contrasena">CONTRASEÑA:</label>
         <input id="contrasena" name="contrasena" class="input" type="password" placeholder="Ingresa tu contraseña" required>
       </div>
 
-      <!-- Botón de login y enlace a crear cuenta -->
+      <div id="login-mensaje" class="mensaje"></div>
+
       <div class="form-actions">
-        <div aria-hidden="true"></div> <!-- columna vacía para alinear con los inputs -->
+        <div aria-hidden="true"></div>
         <button type="submit" class="button">ENTRAR</button>
         <a href="#" id="link-crear-cuenta">Crear cuenta</a>
       </div>
 
-      <!-- Enlace para recuperar contraseña -->
       <a href="#">Olvidaste tu contraseña?</a>
     </form>
   </header>
 
   <!-- FORMULARIO DE REGISTRO -->
-  <header class="crear-cuenta" id="registro-container">
-    <form class="form-account" action="http://localhost:8080/api/register" method="post" autocomplete="off">
+  <header class="crear-cuenta" id="registro-container" style="display:none;">
+    <form class="form-account" autocomplete="off">
       
-      <!-- Grupo de nombre -->
       <div class="form-group">
         <label for="nombre" class="usuario">NOMBRE:</label>
         <input id="nombre" name="usuario" class="input" type="text" placeholder="Ingresa tu nombre" required>
       </div>
 
-      <!-- Grupo de correo -->
       <div class="form-group">
         <label for="correo" class="usuario">CORREO:</label>
         <input id="correo" name="correo" class="input" type="email" placeholder="Ingresa tu correo" required>
       </div>
 
-      <!-- Grupo de contraseña -->
       <div class="form-group">
         <label for="pass1" class="contrasena">CONTRASEÑA:</label>
         <input id="pass1" name="contrasena" class="input" type="password" placeholder="Ingresa tu contraseña" required>
       </div>
 
-      <!-- Grupo de confirmar contraseña -->
       <div class="form-group">
         <label for="pass2" class="contrasena">CONFIRMAR:</label>
         <input id="pass2" name="confirmar" class="input" type="password" placeholder="Repite la contraseña" required>
       </div>
 
-      <!-- Botón de registro y enlace para volver al login -->
+      <div id="registro-mensaje" class="mensaje"></div>
+
       <div class="form-actions">
         <button type="submit" class="button">Registrarse</button>
         <a href="#" id="link-volver-login">Volver al login</a>
@@ -75,5 +68,6 @@
     </form>
   </header>
 
+  <script src="logic.js"></script>
 </body>
 </html>
