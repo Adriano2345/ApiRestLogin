@@ -1,0 +1,99 @@
+/* ================================
+   CONTENEDOR GENERAL
+================================= */
+.registros-container,
+.crear-cuenta {
+  display: flex;
+  justify-content: center;  /* centra horizontal */
+  align-items: center;      /* centra vertical */
+  min-height: 100vh;        /* ocupa toda la altura de la pantalla */
+  background-color: #ffffff;
+  flex-direction: column;
+}
+
+/* ================================
+   FORMULARIOS
+================================= */
+.form-login,
+.form-account {
+  display: flex;
+  flex-direction: column;   /* los elementos apilados verticalmente */
+  gap: 15px;                /* espacio entre grupos */
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  align-items: center;      /* centra los elementos dentro del form */
+}
+
+/* ================================
+   GRUPOS DE LABEL + INPUT
+================================= */
+.form-group {
+  display: flex;             /* label e input en fila */
+  justify-content: flex-start; 
+  align-items: center;       /* alineados verticalmente */
+}
+
+/* ================================
+   LABELS
+================================= */
+.usuario,
+.contrasena {
+  width: 120px;              /* mismo ancho para todos */
+  font-weight: bold;
+  text-align: right;         /* texto pegado a la derecha */
+  margin-right: 10px;        /* espacio entre label e input */
+}
+
+/* ================================
+   INPUTS
+================================= */
+.input {
+  padding: 10px;
+  width: 250px;              /* mismo ancho que el form-actions */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* ================================
+   BOTONES
+================================= */
+.button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+/* ================================
+   ACCIONES DEL FORMULARIO
+   (botón + enlaces)
+================================= */
+.form-actions {
+  display: flex;
+  justify-content: space-between; /* separa el botón del enlace */
+  align-items: center;
+  width: 250px;                   /* igual que los inputs */
+  margin-top: 10px;
+}
+
+.form-actions .button {
+  width: 120px;                  /* mismo tamaño que en login */
+  margin-bottom: 8px;
+}
+
+/* ================================
+   OCULTAR FORMULARIO DE REGISTRO POR DEFECTO
+================================= */
+#registro-container {
+  display: none;
+}
